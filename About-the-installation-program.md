@@ -1,1 +1,0 @@
-Here are some questions about downloading, installing and decompressing the software.
