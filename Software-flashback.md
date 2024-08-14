@@ -1,3 +1,3 @@
-If you find the problem of software flashback, Android devices may not support An kali.
+If you find that the software flashes back after decompression or before decompression, Android devices may not support An kali.
 
 Solution: Try downloading again.
